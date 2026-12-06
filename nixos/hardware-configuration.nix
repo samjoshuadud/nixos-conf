@@ -24,6 +24,12 @@
       options = [ "fmask=0177" "dmask=0077" ];
     };
 
+  fileSystems."/data" =
+    { device = "/dev/disk/by-uuid/715c3a73-ef1f-49d7-8ab2-cfbb0722a823";
+      fsType = "ext4";
+      options = [ "nofail" ];
+    };
+
   swapDevices =
     [ { device = "/dev/disk/by-uuid/7997c10a-334b-4cc5-ac84-f4b31e27e03a"; }
     ];
