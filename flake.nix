@@ -8,10 +8,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
-    antigravity-nix = {
-      url =  "github:jacopone/antigravity-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     any-nix-shell = {
       url = "github:samjoshuadud/any-nix-shell";
       flake = false;
@@ -31,7 +27,7 @@
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, zen-browser, antigravity-nix, any-nix-shell, nixs, ambxst, waylandar, lanzaboote, ... }: {
+  outputs = { self, nixpkgs, home-manager, zen-browser, any-nix-shell, nixs, ambxst, waylandar, lanzaboote, ... }: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -47,7 +43,6 @@
           home-manager.backupFileExtension = "backup";
           home-manager.extraSpecialArgs = { 
             zenBrowser = zen-browser; 
-            antigravityNix = antigravity-nix;
             anyNixShell = any-nix-shell;
             nixs-search = nixs;
             Waylandar = waylandar;

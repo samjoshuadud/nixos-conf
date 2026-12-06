@@ -1,4 +1,4 @@
-{ pkgs, antigravityNix, anyNixShell, nixs-search, ... }:
+{ pkgs, anyNixShell, nixs-search, ... }:
 {
   home.packages = with pkgs; [
     gcc
@@ -12,7 +12,6 @@
     nil
     alejandra
     gh
-    antigravityNix.packages.x86_64-linux.google-antigravity-cli
     (any-nix-shell.overrideAttrs (old: {
       src = anyNixShell;
     }))

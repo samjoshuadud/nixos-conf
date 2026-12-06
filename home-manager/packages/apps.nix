@@ -1,4 +1,4 @@
-{ pkgs, zenBrowser, antigravityNix, Waylandar, ... }:  # ← add these
+{ pkgs, zenBrowser, Waylandar, ... }:  # ← add these
 {
   home.packages = with pkgs; [
     htop
