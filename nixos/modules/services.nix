@@ -22,6 +22,10 @@
 
   virtualisation.docker.enable = true;
 
+  virtualisation.docker.daemon.settings = {
+    log-driver = "json-file";
+  };
+
   services.flatpak.enable = true;  # for Sober (Roblox Player), installed via `flatpak install`
 
   xdg.portal = {
