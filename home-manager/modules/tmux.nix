@@ -88,6 +88,7 @@
 
       # Custom keybindings
       bind g popup -d "#{pane_current_path}" -xC -yC -w 90% -h 90% -E lazygit
+      bind m popup -d "#{pane_current_path}" -xC -yC -w 90% -h 90% -E /home/punisher/Projects/lazyfmess/lazyfmess
       bind p popup -d "#{pane_current_path}" -xC -yC -w 50% -h 50% 
       bind q popup -d "#{pane_current_path}" -xC -yC -w 90% -h 90% -E lazysql
       bind e popup -d "#{pane_current_path}" -xC -yC -w 90% -h 90% -E 'tmux new-session yazi \; set status off'
