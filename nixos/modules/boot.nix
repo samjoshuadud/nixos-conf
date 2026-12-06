@@ -19,9 +19,6 @@
   #   -> reboot, enable Secure Boot in BIOS
   environment.systemPackages = [ pkgs.sbctl ];
 
-  # Kernel ntfs3 driver — needed to mount Windows partitions.
-  boot.supportedFilesystems = [ "ntfs" ];
-
   # ESP is small and now holds two bootloaders' worth of entries.
   boot.loader.systemd-boot.configurationLimit = 10;
 }
