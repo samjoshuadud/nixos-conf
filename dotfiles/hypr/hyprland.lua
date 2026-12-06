@@ -13,7 +13,7 @@ hl.monitor({
 --     scale    = 1,
 --     mirror   = "eDP-1",
 -- })
-
+--
 
 -- Second monitor RULES
 hl.monitor({
