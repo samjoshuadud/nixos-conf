@@ -6,7 +6,7 @@ hl.bind("SUPER + C", hl.dsp.window.close())
 hl.bind("SUPER + SHIFT + ESCAPE", hl.dsp.exit())
 
 -- Applications
-hl.bind("SUPER + E", hl.dsp.exec_cmd("uwsm app -- kitty --class yazi-popup -o remember_window_size=no -o initial_window_width=1700 -o initial_window_height=950 -e yazi"))
+hl.bind("SUPER + E", hl.dsp.exec_cmd("uwsm app -- kitty -1 --class yazi-popup -e yazi"))
 hl.bind("SUPER + W", hl.dsp.exec_cmd("uwsm app -- " .. browser))
 hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("uwsm app -- " .. browser .. " --private-window"))
 hl.bind("SUPER + CTRL + RETURN", hl.dsp.exec_cmd("uwsm app -- kitty -e tmux"))
