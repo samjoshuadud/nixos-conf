@@ -37,6 +37,7 @@ hl.bind("SUPER + COMMA", hl.dsp.global("barpyr:wallpaper"))
 hl.bind("SUPER + a", hl.dsp.global("barpyr:launcher"))
 hl.bind("SUPER + ESCAPE", hl.dsp.global("barpyr:session"))
 hl.bind("SUPER + V", hl.dsp.global("barpyr:clipboard"))
+hl.bind("SUPER + N", hl.dsp.global("barpyr:wifi"))
 
 -- Screenshots
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("shot region"))

@@ -17,7 +17,7 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    match = { class = "^(yazi-popup|barpyr-network)$" },
+    match = { class = "^(yazi-popup)$" },
     float = true,
     size = "(monitor_w*0.9) (monitor_h*0.9)",
     center = true,
