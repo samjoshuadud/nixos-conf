@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 {
   time.timeZone = "Asia/Manila";
 
@@ -23,6 +23,7 @@
   fonts = {
     enableDefaultPackages = true;
     fontDir.enable = true;
+    packages = with pkgs; [ nerd-fonts.symbols-only roboto ];
   };
 
 }
