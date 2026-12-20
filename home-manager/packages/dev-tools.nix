@@ -30,8 +30,10 @@
     vscode
     virt-manager
 
+    wl-clipboard
 
 
+    sox
     vinegar
   ];
 }
