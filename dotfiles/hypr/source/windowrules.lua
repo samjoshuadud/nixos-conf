@@ -17,6 +17,12 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    match = { class = "^(yazi-popup)$" },
+    float = true,
+    center = true,
+})
+
+hl.window_rule({
     match = { fullscreen = true },
     idle_inhibit = "always",
 })
