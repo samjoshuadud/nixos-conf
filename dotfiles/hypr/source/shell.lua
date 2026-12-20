@@ -30,6 +30,7 @@ if matugen then matugen() end
 -- Wallpaper / launcher
 hl.bind("SUPER + COMMA", hl.dsp.exec_cmd("setwall pick"))
 hl.bind("SUPER + a", hl.dsp.global("barpyr:launcher"))
+hl.bind("SUPER + ESCAPE", hl.dsp.global("barpyr:session"))
 
 -- Lock + scratchpad
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("loginctl lock-session"))
