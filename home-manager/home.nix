@@ -10,7 +10,6 @@ in
     ./modules/tmux.nix
     ./modules/fish.nix
     ./modules/session.nix
-    ./modules/mailnotify.nix
   ];
 
   home.username = "punisher";
