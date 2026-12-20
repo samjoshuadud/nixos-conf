@@ -21,6 +21,7 @@
     noto-fonts-color-emoji
     liberation_ttf
     nerd-fonts.symbols-only
+    roboto
 
     gsettings-desktop-schemas
     glib
