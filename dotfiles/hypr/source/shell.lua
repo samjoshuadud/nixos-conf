@@ -41,6 +41,7 @@ hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("shot region"))
 hl.bind("Print", hl.dsp.exec_cmd("shot screen"))
 hl.bind("SUPER + Print", hl.dsp.exec_cmd("shot window"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("shot all"))
+hl.bind("SUPER + S", hl.dsp.global("barpyr:screenshot"))
 
 -- Lock + scratchpad
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("loginctl lock-session"))
