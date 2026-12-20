@@ -9,7 +9,7 @@
   programs.kitty = {
     enable = true;
     extraConfig = ''
-      include ~/.cache/ambxst/kitty.conf
+      include ~/.cache/matugen/kitty.conf
     '';
     settings = {
       window_padding_width = 15;

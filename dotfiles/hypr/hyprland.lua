@@ -44,8 +44,8 @@ require("source/input")
 require("source/appearance")
 require("source/misc")
 
--- Ambxst
-loadfile(os.getenv("HOME") .. "/.local/share/ambxst/hyprland.lua")()
+-- Shell bits that used to come from ambxst
+require("source/shell")
 
 -- Overrides
 require("source/myown")

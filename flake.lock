@@ -1,26 +1,5 @@
 {
   "nodes": {
-    "ambxst": {
-      "inputs": {
-        "axctl": "axctl",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792130006,
-        "narHash": "sha256-2gGXS8PQEznqpO78cIkoFyf3y5FrC7rLaLdUTcw9rU4=",
-        "owner": "samjoshuadud",
-        "repo": "Ambxst",
-        "rev": "700ef11e3e0b4c633ac47a76cbefa1c86e104a59",
-        "type": "github"
-      },
-      "original": {
-        "owner": "samjoshuadud",
-        "repo": "Ambxst",
-        "type": "github"
-      }
-    },
     "any-nix-shell": {
       "flake": false,
       "locked": {
@@ -34,27 +13,6 @@
       "original": {
         "owner": "samjoshuadud",
         "repo": "any-nix-shell",
-        "type": "github"
-      }
-    },
-    "axctl": {
-      "inputs": {
-        "nixpkgs": [
-          "ambxst",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791508759,
-        "narHash": "sha256-Mjsz3Xv1+pLLMiX+XuN/96Dy3s0/LvXxuuFKEpZSrBU=",
-        "owner": "Axenide",
-        "repo": "axctl",
-        "rev": "5613241b25e00f4fb8ccf9bd9e15bdc25c294d03",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Axenide",
-        "repo": "axctl",
         "type": "github"
       }
     },
@@ -286,7 +244,6 @@
     },
     "root": {
       "inputs": {
-        "ambxst": "ambxst",
         "any-nix-shell": "any-nix-shell",
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",

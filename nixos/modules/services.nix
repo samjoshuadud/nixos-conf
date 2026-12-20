@@ -2,6 +2,7 @@
 {
   services.blueman.enable = true;
   services.upower.enable = true;
+  services.power-profiles-daemon.enable = true;
   services.spice-vdagentd.enable = true;
 
   # Steps the clock instead of slewing, so a big Windows RTC offset corrects

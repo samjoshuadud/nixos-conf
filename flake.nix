@@ -13,10 +13,6 @@
       flake = false;
     };
     nixs.url = "github:samjoshuadud/nixs";
-    ambxst = {
-      url = "github:samjoshuadud/Ambxst";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     waylandar = {
       url = "github:samjoshuadud/waylandar";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -27,11 +23,10 @@
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, zen-browser, any-nix-shell, nixs, ambxst, waylandar, lanzaboote, ... }: {
+  outputs = { self, nixpkgs, home-manager, zen-browser, any-nix-shell, nixs, waylandar, lanzaboote, ... }: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
-        ambxst.nixosModules.default
         lanzaboote.nixosModules.lanzaboote
         {
         nixpkgs.config.allowUnfree = true;

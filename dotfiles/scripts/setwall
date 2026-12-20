@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# setwall [file|pick]  — no arg restores the last wallpaper
+set -eu
+dir="$HOME/Wallpapers"
+state="$HOME/.cache/current-wallpaper"
+
+case "${1:-}" in
+  "")   [ -f "$state" ] || exit 0; wall=$(cat "$state") ;;
+  pick) name=$(cd "$dir" && find . -maxdepth 1 -type f ! -name '*.mp4' -printf '%P\n' | sort | fuzzel --dmenu -p "wallpaper: ") || exit 0
+        wall="$dir/$name" ;;
+  *)    wall=$(realpath "$1") ;;
+esac
+
+# ponytail: mp4 skipped, add mpvpaper here if you start using video walls
+case "$wall" in *.mp4) echo "videos not supported yet" >&2; exit 1 ;; esac
+
+awww query >/dev/null 2>&1 || { awww-daemon & sleep 0.5; }
+awww img "$wall" --transition-type grow --transition-fps 60
+echo "$wall" > "$state"
+
+# gifs: build colors from the first frame
+src="$wall"
+if [[ "$wall" == *.gif ]]; then
+  src="$HOME/.cache/wall-frame.png"
+  ffmpeg -loglevel error -y -i "$wall" -frames:v 1 "$src"
+fi
+matugen image "$src" --mode dark --prefer saturation
+pkill -USR1 -x kitty || true

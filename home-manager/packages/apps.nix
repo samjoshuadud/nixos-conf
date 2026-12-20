@@ -18,6 +18,13 @@
     Waylandar.packages.x86_64-linux.default
     wf-recorder
     swayosd
+    awww
+    matugen
+    fuzzel
+    brightnessctl
+    playerctl
+    ffmpeg
+    (writeShellScriptBin "setwall" (builtins.readFile ../../dotfiles/scripts/setwall))
     ncdu
     transmission_4
 

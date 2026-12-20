@@ -20,6 +20,7 @@
     noto-fonts-cjk-sans
     noto-fonts-color-emoji
     liberation_ttf
+    nerd-fonts.symbols-only
 
     gsettings-desktop-schemas
     glib
