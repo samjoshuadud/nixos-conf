@@ -17,13 +17,17 @@
       url = "github:samjoshuadud/waylandar";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    barpyr = {
+      url = "git+file:///home/punisher/Projects/barpyr";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     lanzaboote = {
       url = "github:nix-community/lanzaboote/v1.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, zen-browser, any-nix-shell, nixs, waylandar, lanzaboote, ... }: {
+  outputs = { self, nixpkgs, home-manager, zen-browser, any-nix-shell, nixs, waylandar, barpyr, lanzaboote, ... }: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -41,6 +45,7 @@
             anyNixShell = any-nix-shell;
             nixs-search = nixs;
             Waylandar = waylandar;
+            Barpyr = barpyr;
           };
           home-manager.users.punisher = import ./home-manager/home.nix;
         }

@@ -2,6 +2,7 @@
 
 hl.on("hyprland.start", function()
     hl.exec_cmd("awww-daemon")
+    hl.exec_cmd("barpyr")
     hl.exec_cmd("sleep 1 && setwall") -- restore last wallpaper + colors
 end)
 

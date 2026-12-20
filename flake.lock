@@ -16,6 +16,26 @@
         "type": "github"
       }
     },
+    "barpyr": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797759311,
+        "narHash": "sha256-FVi5o9PC9Br9WSf7gFF23uGiapcFCadwKfWkTrJsQs4=",
+        "ref": "refs/heads/main",
+        "rev": "be3b22b26db6497cdb536092a40ced4260911744",
+        "revCount": 9,
+        "type": "git",
+        "url": "file:///home/punisher/Projects/barpyr"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///home/punisher/Projects/barpyr"
+      }
+    },
     "crane": {
       "locked": {
         "lastModified": 1781825982,
@@ -245,6 +265,7 @@
     "root": {
       "inputs": {
         "any-nix-shell": "any-nix-shell",
+        "barpyr": "barpyr",
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",
         "nixpkgs": "nixpkgs",
