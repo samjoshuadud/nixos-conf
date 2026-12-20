@@ -11,6 +11,10 @@
     maxCacheTtl = 28800;
   };
 
+  home.activation.mailDir = config.lib.dag.entryAfter [ "writeBoundary" ] ''
+    mkdir -p "$HOME/Mail/gmail"
+  '';
+
   home.file.".mbsyncrc".text = ''
     IMAPAccount gmail
     Host imap.gmail.com
