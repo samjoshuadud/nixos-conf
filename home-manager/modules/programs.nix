@@ -332,6 +332,8 @@
     Wants = [ "graphical-session-pre.target" ];
     After = [ "graphical-session-pre.target" ];
   };
+  services.hypridle.enable = true;
+
   xdg.mimeApps = {
     enable = true;
     defaultApplications."inode/directory" = "org.gnome.Nautilus.desktop";
