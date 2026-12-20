@@ -1,10 +1,7 @@
 -- What ambxst's hyprland.lua gave us, minus the ambxst calls.
 
 hl.on("hyprland.start", function()
-    hl.exec_cmd("awww-daemon")
     hl.exec_cmd("barpyr")
-    hl.exec_cmd("wl-paste --type text --watch cliphist store")
-    hl.exec_cmd("wl-paste --type image --watch cliphist store")
     hl.exec_cmd("sleep 1 && setwall") -- restore last wallpaper + colors
 end)
 

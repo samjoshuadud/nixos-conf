@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, Barpyr, ... }:
 let
   dotfiles = "${config.home.homeDirectory}/nixos/dotfiles";
 in
@@ -21,6 +21,7 @@ in
     "matugen".source   = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/matugen";
     "fuzzel".source    = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/fuzzel";
     "nvim".source      = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/nvim";
+    "barpyr/matugen/colors.json".source = "${Barpyr.packages.x86_64-linux.default}/share/barpyr/matugen/colors.json";
   };
 
   programs.home-manager.enable = true;
