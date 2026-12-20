@@ -87,7 +87,7 @@
       bind m popup -d "#{pane_current_path}" -xC -yC -w 90% -h 90% -E /home/punisher/Projects/lazyfmess/lazyfmess
       bind p popup -d "#{pane_current_path}" -xC -yC -w 50% -h 50% 
       bind q popup -d "#{pane_current_path}" -xC -yC -w 90% -h 90% -E lazysql
-      bind e run-shell -b "kitty --class yazi-popup -o remember_window_size=no -o initial_window_width=1700 -o initial_window_height=950 -d #{q:pane_current_path} yazi"
+      bind e new-window -c "#{pane_current_path}" yazi
 
       # Open panes in current directory
       bind - split-window -c '#{pane_current_path}'
