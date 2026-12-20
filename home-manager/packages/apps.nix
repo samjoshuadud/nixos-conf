@@ -26,6 +26,11 @@
     playerctl
     ffmpeg
     (writeShellScriptBin "setwall" (builtins.readFile ../../dotfiles/scripts/setwall))
+    (writeShellApplication {
+      name = "shot";
+      runtimeInputs = [ grim slurp wl-clipboard jq libnotify ];
+      text = builtins.readFile ../../dotfiles/scripts/shot;
+    })
     ncdu
     transmission_4
 
