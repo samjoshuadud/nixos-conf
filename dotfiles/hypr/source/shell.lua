@@ -3,6 +3,8 @@
 hl.on("hyprland.start", function()
     hl.exec_cmd("awww-daemon")
     hl.exec_cmd("barpyr")
+    hl.exec_cmd("wl-paste --type text --watch cliphist store")
+    hl.exec_cmd("wl-paste --type image --watch cliphist store")
     hl.exec_cmd("sleep 1 && setwall") -- restore last wallpaper + colors
 end)
 
@@ -34,6 +36,7 @@ if matugen then matugen() end
 hl.bind("SUPER + COMMA", hl.dsp.exec_cmd("setwall pick"))
 hl.bind("SUPER + a", hl.dsp.global("barpyr:launcher"))
 hl.bind("SUPER + ESCAPE", hl.dsp.global("barpyr:session"))
+hl.bind("SUPER + V", hl.dsp.global("barpyr:clipboard"))
 
 -- Screenshots
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("shot region"))

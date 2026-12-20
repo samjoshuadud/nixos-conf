@@ -23,6 +23,7 @@
     matugen
     fuzzel
     brightnessctl
+    cliphist
     playerctl
     ffmpeg
     (writeShellScriptBin "setwall" (builtins.readFile ../../dotfiles/scripts/setwall))
