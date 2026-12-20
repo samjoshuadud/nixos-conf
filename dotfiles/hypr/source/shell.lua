@@ -36,7 +36,7 @@ hl.bind("SUPER + a", hl.dsp.global("barpyr:launcher"))
 hl.bind("SUPER + ESCAPE", hl.dsp.global("barpyr:session"))
 
 -- Screenshots
-hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("shot region"))
+hl.bind("SUPER + SHIFT + S", hl.dsp.global("barpyr:screenshot"))
 hl.bind("Print", hl.dsp.exec_cmd("shot screen"))
 hl.bind("SUPER + Print", hl.dsp.exec_cmd("shot window"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("shot all"))
