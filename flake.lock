@@ -23,11 +23,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797764431,
-        "narHash": "sha256-JGAdmnW0FK/ZZC5iiCUfgU3ZArRK7JgH/hGaD9LqBsQ=",
+        "lastModified": 1797764813,
+        "narHash": "sha256-7XJfvYSDu135DBhiqW1w+LGmtWFnSEpOFAeC7ykcduQ=",
         "ref": "refs/heads/main",
-        "rev": "fb9b06e526566d6d97786e12ce3304555483f248",
-        "revCount": 70,
+        "rev": "3ee1b3c3d9a677acff1b78aaa5d655607dc2dade",
+        "revCount": 72,
         "type": "git",
         "url": "file:///home/punisher/Projects/barpyr"
       },
