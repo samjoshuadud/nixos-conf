@@ -40,8 +40,6 @@
     Create Near
     Remove None
     Expunge None
-    MaxMessages 5000
-    ExpireUnread yes
     SyncState *
   '';
 
