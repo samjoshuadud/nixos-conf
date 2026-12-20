@@ -19,6 +19,7 @@ in
   xdg.configFile = {
     "hypr".source      = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/hypr";
     "matugen".source   = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/matugen";
+    "fuzzel".source    = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/fuzzel";
     "nvim".source      = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/nvim";
   };
 
