@@ -23,6 +23,9 @@ hl.config({
     },
 })
 
+local matugen = loadfile(os.getenv("HOME") .. "/.cache/matugen/hyprland.lua")
+if matugen then matugen() end
+
 -- Wallpaper / launcher
 hl.bind("SUPER + COMMA", hl.dsp.exec_cmd("setwall pick"))
 hl.bind("SUPER + a", hl.dsp.exec_cmd("fuzzel"), { release = true })

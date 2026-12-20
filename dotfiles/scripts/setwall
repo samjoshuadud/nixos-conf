@@ -26,3 +26,4 @@ if [[ "$wall" == *.gif ]]; then
 fi
 matugen image "$src" --mode dark --prefer saturation
 pkill -USR1 -x kitty || true
+hyprctl reload >/dev/null
