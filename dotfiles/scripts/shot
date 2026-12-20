@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# shot [region|window|screen]
+# shot [region|window|screen|all]
 set -euo pipefail
 
 dir="${SHOT_DIR:-$HOME/Pictures/Screenshots}"
@@ -19,8 +19,11 @@ case "${1:-region}" in
     output=$(hyprctl monitors -j | jq -r '.[] | select(.focused) | .name')
     grim -o "$output" "$file"
     ;;
+  all)
+    grim "$file"
+    ;;
   *)
-    echo "usage: shot [region|window|screen]" >&2
+    echo "usage: shot [region|window|screen|all]" >&2
     exit 1
     ;;
 esac
