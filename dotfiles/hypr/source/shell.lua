@@ -17,6 +17,9 @@ hl.config({
         },
         layout = "dwindle",
     },
+    misc = {
+        allow_session_lock_restore = true,
+    },
     decoration = {
         rounding = 16,
         shadow = { enabled = true, range = 8, color = "rgba(00000080)" },
