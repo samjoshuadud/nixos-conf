@@ -9,7 +9,7 @@ import time
 from pathlib import Path
 
 HOST = "imap.gmail.com"
-IDLE_SECONDS = 25 * 60
+IDLE_SECONDS = 2 * 60
 RETRY_SECONDS = 30
 MAX_PER_CHECK = 5
 STATE = Path(os.environ.get("XDG_STATE_HOME") or Path.home() / ".local/state") / "mailnotify" / "last_uid"
