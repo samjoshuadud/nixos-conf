@@ -35,6 +35,11 @@ hl.bind("SUPER + COMMA", hl.dsp.exec_cmd("setwall pick"))
 hl.bind("SUPER + a", hl.dsp.global("barpyr:launcher"))
 hl.bind("SUPER + ESCAPE", hl.dsp.global("barpyr:session"))
 
+-- Screenshots
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("shot region"))
+hl.bind("Print", hl.dsp.exec_cmd("shot screen"))
+hl.bind("SUPER + Print", hl.dsp.exec_cmd("shot window"))
+
 -- Lock + scratchpad
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("loginctl lock-session"))
 hl.bind("SUPER + SHIFT + V", hl.dsp.workspace.toggle_special(""))
