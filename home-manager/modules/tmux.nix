@@ -72,11 +72,7 @@
       bind-key -n M-l if -F "#{@pane-is-vim}" 'send-keys M-l' 'resize-pane -R 3'
 
       # Yazi passthrough
-      set -g allow-passthrough on
-
-      # Without this tmux parses sixel images but draws a "SIXEL IMAGE (WxH)"
-      # placeholder, because kitty's terminfo never advertises sixel.
-      set -as terminal-features ',xterm-kitty:sixel'
+      set -g allow-passthrough all
 
       set -ga update-environment TERM
       set -ga update-environment TERM_PROGRAM
