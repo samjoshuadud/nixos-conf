@@ -29,7 +29,7 @@ if matugen then matugen() end
 
 -- Wallpaper / launcher
 hl.bind("SUPER + COMMA", hl.dsp.exec_cmd("setwall pick"))
-hl.bind("SUPER + a", hl.dsp.exec_cmd("fuzzel"), { release = true })
+hl.bind("SUPER + a", hl.dsp.global("barpyr:launcher"), { release = true })
 
 -- Lock + scratchpad
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("loginctl lock-session"))
