@@ -26,6 +26,12 @@
     log-driver = "json-file";
   };
 
+  # Epson L3110 (USB). L3110 is only in the v1 escpr driver, not escpr2.
+  services.printing = {
+    enable = true;
+    drivers = [ pkgs.epson-escpr ];
+  };
+
   services.flatpak.enable = true;  # for Sober (Roblox Player), installed via `flatpak install`
 
   xdg.portal = {
