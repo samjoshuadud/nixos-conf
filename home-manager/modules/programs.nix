@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, pkgs, ... }:
 {
   programs.git = {
     enable = true;
@@ -316,4 +316,24 @@
   };
   # Link custom fastfetch logo pngs
   xdg.configFile."fastfetch/pngs".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dotfiles/fastfetch/pngs";
+
+  # yazi as the browser file picker via xdg-desktop-portal-termfilechooser
+  xdg.configFile."xdg-desktop-portal-termfilechooser/config".text = ''
+    [filechooser]
+    cmd=${pkgs.xdg-desktop-portal-termfilechooser}/share/xdg-desktop-portal-termfilechooser/yazi-wrapper.sh
+    default_dir=$HOME
+    env=TERMCMD=kitty --class file_chooser
+  '';
+  # Hyprland isn't started by systemd, so graphical-session.target never comes up
+  # and xdg-desktop-portal (Requisite= on it) refuses to start. Hyprland starts this.
+  systemd.user.targets.hyprland-session.Unit = {
+    Description = "Hyprland session";
+    BindsTo = [ "graphical-session.target" ];
+    Wants = [ "graphical-session-pre.target" ];
+    After = [ "graphical-session-pre.target" ];
+  };
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications."inode/directory" = "org.gnome.Nautilus.desktop";
+  };
 }

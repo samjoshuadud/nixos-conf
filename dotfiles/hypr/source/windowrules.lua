@@ -20,3 +20,10 @@ hl.window_rule({
     match = { fullscreen = true },
     idle_inhibit = "always",
 })
+
+hl.window_rule({
+    match = { class = "^(file_chooser)$" },
+    float = true,
+    size = "60% 60%",
+    center = true,
+})
