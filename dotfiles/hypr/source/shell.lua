@@ -47,7 +47,6 @@ hl.bind("SUPER + S", hl.dsp.global("barpyr:screenshot"))
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("loginctl lock-session"))
 hl.bind("SUPER + SHIFT + V", hl.dsp.workspace.toggle_special(""))
 hl.bind("SUPER + ALT + V", hl.dsp.window.move({ workspace = "special" }))
-hl.bind("switch:Lid Switch", hl.dsp.exec_cmd("loginctl lock-session"), { locked = true })
 
 -- Media
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"))

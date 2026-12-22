@@ -20,6 +20,7 @@
     powerKey = "suspend";
     powerKeyLongPress = "poweroff";
     lidSwitch = "suspend";
+    lidSwitchDocked = "ignore";
   };
 
   virtualisation.docker.enable = true;

@@ -1,9 +1,21 @@
-hl.monitor({
-    output   = "eDP-1",
-    mode     = "preferred",
-    position = "auto",
-    scale    = 1,
-})
+local dual_screens = false
+
+local function sync_laptop_screen()
+    local p = io.popen("grep -l '^connected' /sys/class/drm/card*-*/status | grep -v eDP")
+    local external = p:read("a") ~= ""
+    p:close()
+    hl.monitor({
+        output   = "eDP-1",
+        mode     = "preferred",
+        position = "auto",
+        scale    = 1,
+        disabled = external and not dual_screens,
+    })
+end
+
+sync_laptop_screen()
+hl.on("monitor.added", sync_laptop_screen)
+hl.on("monitor.removed", sync_laptop_screen)
 
 -- For normal uses:
 -- hl.monitor({
@@ -23,7 +35,7 @@ hl.monitor({
     scale    = 1,
 })
 
-hl.workspace_rule({ workspace = "1", monitor = "eDP-1", default = true, persistent = true })
+hl.workspace_rule({ workspace = "1", monitor = "HDMI-A-1", default = true, persistent = true })
 hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", default = true, persistent = true })
 hl.workspace_rule({ workspace = "3", monitor = "HDMI-A-1", default = true, persistent = true })
 hl.workspace_rule({ workspace = "4", monitor = "HDMI-A-1", default = true, persistent = true })
