@@ -2,6 +2,23 @@
 {
   programs.tmux = {
     enable = true;
+    package = pkgs.tmux.overrideAttrs (old: {
+      version = "3.9";
+      src = pkgs.fetchFromGitHub {
+        owner = "tmux";
+        repo = "tmux";
+        rev = "24721d98e6f292a1d28fcf4818139cb7869d1cd4";
+        hash = "sha256-IegpK+ixmQ1oefsnC9XnRZkeXDrWrIw9MHlShd2BS/g=";
+      };
+      postPatch = (old.postPatch or "") + ''
+        substituteInPlace configure.ac --replace-fail "next-3.9" "3.9"
+      '';
+      buildInputs = old.buildInputs ++ [
+        pkgs.zlib
+        pkgs.libpng
+      ];
+      configureFlags = old.configureFlags ++ [ "--enable-images" ];
+    });
     shortcut = "a";
     baseIndex = 1;
     mouse = true;
