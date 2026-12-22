@@ -1,4 +1,5 @@
-local dual_screens = false
+-- "external", "extend" or "mirror"
+local screen_mode = "external"
 
 local function sync_laptop_screen()
     local p = io.popen("grep -l '^connected' /sys/class/drm/card*-*/status | grep -v eDP")
@@ -9,7 +10,7 @@ local function sync_laptop_screen()
         mode     = "preferred",
         position = "auto",
         scale    = 1,
-        disabled = external and not dual_screens,
+        disabled = external and screen_mode == "external",
     })
 end
 
@@ -33,6 +34,7 @@ hl.monitor({
     mode     = "1920x1080@100",
     position = "auto",
     scale    = 1,
+    mirror   = screen_mode == "mirror" and "eDP-1" or nil,
 })
 
 hl.workspace_rule({ workspace = "1", monitor = "HDMI-A-1", default = true, persistent = true })
